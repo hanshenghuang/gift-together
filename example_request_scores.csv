@@ -1,0 +1,291 @@
+﻿product_id,product_name,price,similarity_score,has_query,query_in_vocabulary,has_interests,interest_score,has_occasions,occasion_score,trend_score
+W001,Versace Eros Flame EDT 3.4oz,70.94,0.0,True,True,True,0.0,False,0.0,0.524
+W002,"onn 55"" Fresco Art Frame 4K Google TV",548.0,0.0,True,True,True,0.0,False,0.0,0.715
+W003,LEGO Botanicals Cozy Plants,22.96,0.0,True,True,True,0.0,False,0.0,0.418
+W004,Keurig K-Duo Hot & Iced Coffee Maker,109.0,0.28775224972034796,True,True,True,1.0,False,0.0,0.73
+W005,Apple AirPods Pro 3,199.0,0.0,True,True,True,0.0,False,0.0,0.78
+W006,"Apple MacBook Neo 13""",799.0,0.0,True,True,True,0.0,False,0.0,0.74
+W007,"Blackstone 28"" 2-Burner Griddle",197.0,0.0,True,True,True,0.0,False,0.0,0.572
+W008,KPop Demon Hunters Rumi Fashion Doll,68.0,0.0,True,True,True,0.0,False,0.0,0.748
+W009,Caraway Ceramic Cookware Set 12-pc,356.0,0.0,True,True,True,0.0,False,0.0,0.313
+W010,L'ANGE Axia HaloRing Hair Dryer,99.0,0.0,True,True,True,0.0,False,0.0,0.783
+W011,"Hisense 65"" 4K Roku TV",228.0,0.0,True,True,True,0.0,False,0.0,0.689
+W012,"Apple iPad Air M4 11""",595.0,0.0,True,True,True,0.0,False,0.0,0.765
+W013,Sunrise on the Reaping (Hunger Games) paperback,13.48,0.0,True,True,True,0.0,False,0.0,0.772
+W014,Nintendo Switch 2,499.0,0.0,True,True,True,0.0,False,0.0,0.832
+W015,Instax Mini SE + 10 film (pink),45.0,0.0,True,True,True,0.0,False,0.0,0.617
+W016,"VIZIO 75"" Quantum 4K QLED TV",348.0,0.0,True,True,True,0.0,False,0.0,0.658
+W017,KPop Demon Hunters Rumi Singing Doll,31.98,0.0,True,True,True,0.0,False,0.0,0.748
+W018,Beats Solo 4 On-Ear Headphones,99.95,0.0,True,True,True,0.0,False,0.0,0.575
+W019,Beautiful 10-in-1 6Qt Multi-Cooker,59.0,0.0,True,True,True,0.0,False,0.0,0.237
+W020,Nex Playground Motion Game System,299.0,0.0,True,True,True,0.0,False,0.0,0.615
+W021,"Blackstone 36"" 4-Burner Griddle",264.0,0.0,True,True,True,0.0,False,0.0,0.572
+W022,Owala FreeSip 24oz Water Bottle,29.97,0.0,True,True,True,0.0,False,0.0,0.762
+W023,Ray-Ban Meta Gen 2 Smart Glasses,459.0,0.0,True,True,True,0.0,False,0.0,0.532
+W024,Crock-Pot 7Qt Slow Cooker,34.96,0.0,True,True,True,0.0,False,0.0,0.505
+W025,Easy-Bake Ultimate Oven,49.97,0.0,True,True,True,0.0,False,0.0,0.39
+W026,LeapFrog LeapMove Learning Game,49.97,0.0,True,True,True,0.0,False,0.0,0.615
+W027,Oura Ring 5,399.0,0.0,True,True,True,0.0,False,0.0,0.738
+W028,Barbie Dream Plane Playset,79.0,0.0,True,True,True,0.0,False,0.0,0.828
+W029,"onn 8"" Kids Tablet",106.0,0.0,True,True,True,0.0,False,0.0,0.578
+W030,Ninja Luxe Café Mini Espresso & Drip,349.0,0.25756077802052396,True,True,True,1.0,False,0.0,0.539
+W032,Apple AirTag 2nd Gen,24.99,0.0,True,True,True,0.0,False,0.0,0.658
+W033,Zelda: Ocarina of Time (Switch 2),69.0,0.0,True,True,True,0.0,False,0.0,0.782
+W034,LEGO Pokémon SMART Play Charizard vs Jolteon,96.0,0.0,True,True,True,0.0,False,0.0,0.518
+W035,"Huffy 26"" Mountain Bike (men's)",98.0,0.0,True,True,True,0.0,False,0.0,0.746
+W036,Joyspun Women's Plush Robe,24.98,0.0,True,True,True,0.0,False,0.0,0.306
+W037,Slime Mart DIY Slime Kit,41.99,0.0,True,True,True,0.0,False,0.0,0.487
+W038,Apple AirPods Max USB-C,399.99,0.0,True,True,True,0.0,False,0.0,0.638
+W039,"Bio Ionic Long Barrel Curling Iron 1.25""",97.8,0.0,True,True,True,0.0,False,0.0,0.705
+W040,Michael Kors East West Chain Crossbody,68.0,0.0,True,True,True,0.0,False,0.0,0.445
+W041,Canon EOS Rebel T7 DSLR 2-Lens Kit,599.0,0.0,True,True,True,0.0,False,0.0,0.383
+W042,Huffy Minnie Mouse 6V Ride-On Car,98.0,0.0,True,True,True,0.0,False,0.0,0.511
+W043,Garmin vívoactive 5 Smartwatch,147.53,0.0,True,True,True,0.0,False,0.0,0.691
+W044,Ninja Crispi Pro Glass Air Fryer 6Qt,199.0,0.0,True,True,True,0.0,False,0.0,0.656
+W045,"VIZIO 50"" Mini LED 4K TV",248.0,0.0,True,True,True,0.0,False,0.0,0.572
+W046,Call of Duty: Modern Warfare 4 (PS5),69.0,0.0,True,True,True,0.0,False,0.0,0.793
+W048,NeeDoh Nice Cube Squish Toy,,0.0,True,True,True,0.0,False,0.0,0.824
+W049,Clara Red Light Therapy LED Mask,99.0,0.0,True,True,True,0.0,False,0.0,0.532
+W050,KitchenAid Artisan 5Qt Stand Mixer,329.99,0.0,True,True,True,0.0,False,0.0,0.487
+W051,"Huffy 12"" Disney Princess Kids' Bike",88.0,0.0,True,True,True,0.0,False,0.0,0.692
+W052,JBL Charge 6 Bluetooth Speaker,139.95,0.0,True,True,True,0.0,False,0.0,0.695
+W053,LEGO Ideas Home Alone House,475.0,0.0,True,True,True,0.0,False,0.0,0.437
+W054,"TCL 75"" QM6K Mini LED Google TV",897.99,0.0,True,True,True,0.0,False,0.0,0.658
+W055,Bubble Grand Slam 3-Step Skincare Set,24.97,0.0,True,True,True,0.0,False,0.0,0.391
+W056,Apple Watch Series 11 GPS 46mm,289.0,0.0,True,True,True,0.0,False,0.0,0.835
+W057,"Skylight 27"" Digital Family Calendar",599.99,0.0,True,True,True,0.0,False,0.0,0.548
+W058,Dumpling Squishy Lip Gloss Keychain,6.28,0.0,True,True,True,0.0,False,0.0,0.191
+W059,JBL Flip 7 Portable Speaker,99.95,0.0,True,True,True,0.0,False,0.0,0.695
+W060,LEGO Minifigures Shrek Series,4.97,0.0,True,True,True,0.0,False,0.0,0.303
+W061,Graza Sizzle Olive Oil 25.4oz,13.53,0.0,True,True,True,0.0,False,0.0,0.252
+W062,Medicube PDRN Pink Collagen Gel Masks 4pk,19.97,0.0,True,True,True,0.0,False,0.0,0.759
+W063,"VIZIO 43"" Mini-LED 4K TV",228.0,0.0,True,True,True,0.0,False,0.0,0.55
+W064,NeeDoh Nice Ice Baby 4-pack,41.99,0.0,True,True,True,0.0,False,0.0,0.824
+W065,Ninja SLUSHi XL Frozen Drink Machine,297.0,0.05610080537560202,True,True,True,0.0,False,0.0,0.349
+W066,Free Assembly Cashmere Cable Sweater (puff sleeve),60.0,0.0,True,True,True,0.0,False,0.0,0.601
+W067,Medicube Zero Pore Pad 2.0,20.97,0.0,True,True,True,0.0,False,0.0,0.759
+W068,LEGO Pokémon SMART Play Jigglypuff Concert,12.0,0.0,True,True,True,0.0,False,0.0,0.518
+W069,Google Home Speaker (Gemini),79.0,0.0,True,True,True,0.0,False,0.0,0.362
+W070,Coach Corner Zip Leather Wristlet,46.0,0.0,True,True,True,0.0,False,0.0,0.299
+W071,Ninja Luxe Café Premier Espresso Machine,489.0,0.21422555336601934,True,True,True,1.0,False,0.0,0.539
+W072,Medicube Collagen Jelly Cream,21.97,0.0,True,True,True,0.0,False,0.0,0.759
+W073,Holler Juicebox Body & Hair Mist,4.96,0.0,True,True,True,0.0,False,0.0,0.621
+W074,DAISE Mini Body Mist Trio,15.0,0.0,True,True,True,0.0,False,0.0,0.621
+W075,Little People Animal Farm Playset,39.97,0.0,True,True,True,0.0,False,0.0,0.237
+W076,Free Assembly Cashmere Sweater (long sleeve),45.0,0.0,True,True,True,0.0,False,0.0,0.601
+W077,"Samsung 27"" Odyssey G55C Gaming Monitor",149.0,0.0,True,True,True,0.0,False,0.0,0.782
+W078,"Instax Mini SE Bundle (case, film, album)",83.0,0.0,True,True,True,0.0,False,0.0,0.617
+W079,La Roche-Posay Toleriane Moisturizer SPF30,25.97,0.0,True,True,True,0.0,False,0.0,0.572
+W080,Toniebox 2 + PAW Patrol Tonie,99.97,0.0,True,True,True,0.0,False,0.0,0.56
+W081,Michael Kors Marilyn Medium Tote,87.99,0.0,True,True,True,0.0,False,0.0,0.445
+W082,Cricut Explore 5 Starter Bundle,202.0,0.0,True,True,True,0.0,False,0.0,0.763
+W083,LEGO Minecraft The Skeleton,32.0,0.0,True,True,True,0.0,False,0.0,0.579
+W084,Medicube PDRN Pink Milky Toner,20.97,0.0,True,True,True,0.0,False,0.0,0.759
+W085,Free Assembly 14K Gold-Dipped Hoop Set (3 pr),13.86,0.0,True,True,True,0.0,False,0.0,0.504
+W086,Go Glo Tween Skincare Set,19.97,0.0,True,True,True,0.0,False,0.0,0.167
+W087,A Court of Splintered Harmony (hardcover),22.38,0.0,True,True,True,0.0,False,0.0,0.659
+W088,UGG Women's Tasman II Slipper,129.95,0.0,True,True,True,0.0,False,0.0,0.581
+W089,LEGO KPop Demon Hunters Derpy Tiger,55.95,0.0,True,True,True,0.0,False,0.0,0.748
+W090,Polo Red EDT 4.2oz,45.49,0.0,True,True,True,0.0,False,0.0,0.47
+W091,Olaplex No.4 & No.5 Combo,41.99,0.0,True,True,True,0.0,False,0.0,0.632
+W092,"BaBylissPRO Nano Titanium 1"" Flat Iron",99.99,0.0,True,True,True,0.0,False,0.0,0.66
+W093,Play-Doh Bluey Make 'n Mash Playset,12.97,0.0,True,True,True,0.0,False,0.0,0.786
+W094,GTRACING RGB Gaming Chair w/ Massage,138.0,0.0,True,True,True,0.0,False,0.0,0.704
+W095,Holler Sweet Glaze Lip Treatment Set,10.0,0.0,True,True,True,0.0,False,0.0,0.444
+W096,"Toy Story 5 Buzz Lightyear 12""",34.97,0.0,True,True,True,0.0,False,0.0,0.572
+W097,Coach Open Road EDT 3.3oz,37.99,0.0,True,True,True,0.0,False,0.0,0.322
+W098,Owala FreeSip 32oz Water Bottle,27.97,0.0,True,True,True,0.0,False,0.0,0.762
+W099,Scenario Chunky Twist Chain Necklace,4.96,0.0,True,True,True,0.0,False,0.0,0.46
+W100,Gui Gui Hello Kitty Gloss Slime Kit,12.97,0.0,True,True,True,0.0,False,0.0,0.81
+W101,LOOPS Weekly Reset Hydrogel Face Mask,4.97,0.0,True,True,True,0.0,False,0.0,0.237
+W102,Beautiful 6-pc Silicone Tool Set w/ Crock,32.96,0.0,True,True,True,0.0,False,0.0,0.237
+W103,De'Longhi Dedica Duo Espresso Machine,199.95,0.07603868935234168,True,True,True,1.0,False,0.0,0.386
+W104,Azzaro The Most Wanted EDP Intense,73.0,0.0,True,True,True,0.0,False,0.0,0.498
+W105,Scoop Cashmere Turtleneck Sweater,45.0,0.0,True,True,True,0.0,False,0.0,0.601
+W106,LEGO Disney Stitch & Scrump,55.95,0.0,True,True,True,0.0,False,0.0,0.253
+W107,Theragun Relief Massage Gun,119.99,0.0,True,True,True,0.0,False,0.0,0.454
+W108,Shark Glossi 2-in-1 Styler & Dryer,108.0,0.0,True,True,True,0.0,False,0.0,0.309
+W109,Holler The Glow Method Skincare Set,10.0,0.0,True,True,True,0.0,False,0.0,0.167
+W110,Beautiful Perfect Grind Single-Serve Coffee Maker,109.0,0.24929722340384164,True,True,True,1.0,False,0.0,0.237
+W112,Scenario Faux Suede Crossbody,17.52,0.0,True,True,True,0.0,False,0.0,0.722
+W113,Free Assembly Gold-Dipped Button Necklace,12.6,0.0,True,True,True,0.0,False,0.0,0.715
+W114,La Roche-Posay Effaclar Acne Kit,39.97,0.0,True,True,True,0.0,False,0.0,0.572
+W115,Ninja Creami Scoop & Swirl,279.0,0.05903796226801629,True,True,True,0.0,False,0.0,0.669
+W116,YSL MYSLF EDP 3.3oz (men),109.0,0.0,True,True,True,0.0,False,0.0,0.377
+W117,Greenworks ProPack 3-Tier Tool Storage,198.0,0.0,True,True,True,0.0,False,0.0,0.528
+W118,Meta Quest 3S 128GB VR Headset,442.99,0.0,True,True,True,0.0,False,0.0,0.635
+W119,Cricut Maker 5 Starter Bundle,369.0,0.08402971359751611,True,True,True,0.0,False,0.0,0.763
+W120,Versace Dylan Blue EDT 3.4oz,64.01,0.0,True,True,True,0.0,False,0.0,0.385
+W121,PAPIER B5 Lined Notebook,12.47,0.0,True,True,True,0.0,False,0.0,0.164
+W122,Nespresso Vertuo Next,114.0,0.20085152719207125,True,True,True,1.0,False,0.0,0.618
+W123,Polaroid Now Gen 3 + B&W Film,99.0,0.0,True,True,True,0.0,False,0.0,0.267
+W124,Razer Huntsman Mini Gaming Keyboard,69.0,0.0,True,True,True,0.0,False,0.0,0.685
+W125,Shark CryoGlow LED Face Mask,299.99,0.0,True,True,True,0.0,False,0.0,0.532
+W126,Nespresso Vertuo Pop w/ Frother,119.0,0.19301552860174714,True,True,True,1.0,False,0.0,0.618
+W127,Stanley Classic Vacuum Bottle,36.12,0.08795475606613468,True,True,True,1.0,False,0.0,0.27
+W128,LEGO Pokémon SMART Play Mythical Mew,49.95,0.0,True,True,True,0.0,False,0.0,0.518
+W129,KitchenAid Gourmet Pasta Press Attachment,179.99,0.0,True,True,True,0.0,False,0.0,0.389
+W130,Scoop Cashmere Wedge Sweater,60.0,0.0,True,True,True,0.0,False,0.0,0.601
+W131,D&G The One EDP for Men 5oz,74.28,0.0,True,True,True,0.0,False,0.0,0.396
+W132,Bitzee Doghouse Digital Pet,19.97,0.0,True,True,True,0.0,False,0.0,0.368
+W133,Bose QuietComfort Ultra Headphones II,449.0,0.0,True,True,True,0.0,False,0.0,0.533
+W134,Free Assembly Plaid Fringe Scarf,9.98,0.0,True,True,True,0.0,False,0.0,0.245
+W135,Frozen Deluxe Glam and Go Tote,29.97,0.0,True,True,True,0.0,False,0.0,0.294
+W136,TempSpike Plus Wireless Meat Thermometer,74.99,0.0,True,True,True,0.0,False,0.0,0.5
+W137,Versace Bright Crystal EDT 3oz,76.0,0.0,True,True,True,0.0,False,0.0,0.307
+W138,HyperX QuadCast 2 USB Mic,119.0,0.0,True,True,True,0.0,False,0.0,0.263
+W139,SteelSeries Arctis Nova 7 Gen 2 Headset,159.99,0.0,True,True,True,0.0,False,0.0,0.699
+W140,Crosley Cruiser Plus Record Player,58.45,0.0,True,True,True,0.0,False,0.0,0.706
+W141,"Caraway Ceramic Fry Pan 10.5""",106.0,0.0,True,True,True,0.0,False,0.0,0.313
+W142,Coleman Snap 'N Go 45Qt Cooler,153.99,0.0,True,True,True,0.0,False,0.0,0.82
+W143,Coleman Sundome 6-Person Tent,120.0,0.0,True,True,True,0.0,False,0.0,0.626
+W144,Instax Mini Evo Hybrid Camera,199.0,0.0,True,True,True,0.0,False,0.0,0.395
+W145,Scoop Pave Teardrop Stud Earrings,12.0,0.0,True,True,True,0.0,False,0.0,0.567
+W147,YSL Libre EDP 1.6oz,105.28,0.0,True,True,True,0.0,False,0.0,0.461
+W148,Greenworks 24V 4-Tool Bundle,179.0,0.0,True,True,True,0.0,False,0.0,0.544
+W149,Sonos Ace Headphones,399.0,0.0,True,True,True,0.0,False,0.0,0.246
+W150,Canon PowerShot G7 X Mark III Bundle,1499.0,0.0,True,True,True,0.0,False,0.0,0.575
+W151,PAPIER Undated Daily Planner,14.93,0.0,True,True,True,0.0,False,0.0,0.373
+W152,Entina Tina2 Plus 3D Printer,259.99,0.0,True,True,True,0.0,False,0.0,0.804
+W153,Blackstone Bronco Griddle + Air Fryer,684.0,0.0,True,True,True,0.0,False,0.0,0.572
+W154,DEWALT ATOMIC 20V Drill/Impact Kit,179.99,0.0,True,True,True,0.0,False,0.0,0.515
+W155,Igloo 52Qt Overland Wheeled Cooler,108.0,0.0,True,True,True,0.0,False,0.0,0.82
+W156,Sonos Play Bluetooth Speaker,239.0,0.0,True,True,True,0.0,False,0.0,0.393
+W157,Caraway Stainless Steel 12-pc Set,446.0,0.0,True,True,True,0.0,False,0.0,0.313
+W158,GameSir G7 Pro Controller,79.88,0.0,True,True,True,0.0,False,0.0,0.621
+W159,UGG Men's Tasman II,129.95,0.0,True,True,True,0.0,False,0.0,0.581
+W160,Yamaha APX600 Acoustic-Electric Guitar,389.99,0.0,True,True,True,0.0,False,0.0,0.756
+W161,Greenworks 24V Drill/Driver Bundle,149.0,0.0,True,True,True,0.0,False,0.0,0.544
+W162,RTIC 22Qt Ultra-Light Cooler,134.99,0.0,True,True,True,0.0,False,0.0,0.82
+W163,All-Clad D3 10-pc Cookware Set,799.95,0.0,True,True,True,0.0,False,0.0,0.324
+W164,Skytech Crystal Gaming PC,1499.99,0.0,True,True,True,0.0,False,0.0,0.813
+W165,Warmies Holiday Capybara Heated Plush,29.93,0.0,True,True,True,0.0,False,0.0,0.223
+W166,Solo Stove Yukon 2.0 Fire Pit,499.99,0.0,True,True,True,0.0,False,0.0,0.528
+W167,Breville Infuser Espresso Machine,569.99,0.09714919845755587,True,True,True,1.0,False,0.0,0.626
+W168,UGG Kids Tasman II,119.53,0.0,True,True,True,0.0,False,0.0,0.581
+W169,UGG Women's Coquette Slipper,194.24,0.0,True,True,True,0.0,False,0.0,0.596
+W170,Solawave 4-in-1 Red Light Wand,149.88,0.0,True,True,True,0.0,False,0.0,0.306
+W171,Weber Lumin Compact Electric Grill,399.0,0.0,True,True,True,0.0,False,0.0,0.589
+W172,Sony LinkBuds Fit Earbuds,178.0,0.0,True,True,True,0.0,False,0.0,0.487
+W173,FOREO IRIS 2 Eye Care Set,89.99,0.0,True,True,True,0.0,False,0.0,0.342
+W174,Beautiful Drew Bar Cart,111.23,0.0,True,True,True,0.0,False,0.0,0.407
+W175,Ray-Ban Erika Sunglasses,176.0,0.0,True,True,True,0.0,False,0.0,0.358
+W176,DEWALT 20V Circular Saw (tool only),105.0,0.0,True,True,True,0.0,False,0.0,0.6
+W177,Callaway Tour Performance Golf Hat,39.97,0.0,True,True,True,0.0,False,0.0,0.394
+W178,Kate Spade Thompson Street Satchel,149.0,0.0,True,True,True,0.0,False,0.0,0.501
+W179,Fossil Raquel Watch & Bracelet Set,147.4,0.0,True,True,True,0.0,False,0.0,0.524
+W180,Daisy by Marc Jacobs 3-pc Gift Set,74.83,0.0,True,True,True,0.0,False,0.0,0.375
+W181,Sol de Janeiro Bum Bum Jet Set,34.68,0.0,True,True,True,0.0,False,0.0,0.653
+W182,Kate Spade Madison Saffiano Crossbody,121.38,0.0,True,True,True,0.0,False,0.0,0.501
+W183,D&G The One for Women 3-pc Gift Set,90.98,0.0,True,True,True,0.0,False,0.0,0.396
+W184,UNO Card Game,6.97,0.0,True,True,True,0.0,False,0.0,0.769
+W185,Razor Dirt Rocket MX350 Electric Dirt Bike,298.0,0.0,True,True,True,0.0,False,0.0,0.294
+W186,"Kent Ambush 20"" BMX Bike (boys)",128.0,0.0,True,True,True,0.0,False,0.0,0.692
+W189,Radio Flyer Creativity Car 3-in-1,39.88,0.0,True,True,True,0.0,False,0.0,0.406
+W190,Radio Flyer Folding Toddler Trike,38.44,0.0,True,True,True,0.0,False,0.0,0.406
+W192,VTech Stroll & Discover Activity Walker,29.97,0.0,True,True,True,0.0,False,0.0,0.163
+W195,MEGA BLOKS Big Building Bag 80-pc,14.97,0.0,True,True,True,0.0,False,0.0,0.352
+W196,GOTRAX Edge Hoverboard,88.0,0.0,True,True,True,0.0,False,0.0,0.562
+W197,LEGO Classic Large Creative Brick Box,57.34,0.0,True,True,True,0.0,False,0.0,0.431
+W198,"Huffy 26"" Rock Creek Mountain Bike (women's)",98.0,0.0,True,True,True,0.0,False,0.0,0.746
+W199,"Huffy 16"" Marvel Spider-Man Bike",98.0,0.0,True,True,True,0.0,False,0.0,0.692
+W200,Little Tikes Princess Cozy Coupe,54.0,0.0,True,True,True,0.0,False,0.0,0.294
+W202,LEGO DUPLO Classic Brick Box,23.95,0.0,True,True,True,0.0,False,0.0,0.493
+W203,LEGO Classic Medium Creative Brick Box,21.42,0.0,True,True,True,0.0,False,0.0,0.431
+W204,LeapFrog 100 Words Bilingual Book,14.9,0.0,True,True,True,0.0,False,0.0,0.615
+W208,Play Day Alphabet Foam Mat,16.88,0.0,True,True,True,0.0,False,0.0,0.458
+W209,Let's Go Fishin' Game,8.97,0.0,True,True,True,0.0,False,0.0,0.159
+W210,Hot Wheels Monster Truck 1:64,3.88,0.0,True,True,True,0.0,False,0.0,0.804
+W211,Minnie Mouse Terrific Teapot Tea Set,9.97,0.0,True,True,True,0.0,False,0.0,0.329
+W212,Sorry! Board Game,8.98,0.0,True,True,True,0.0,False,0.0,0.726
+W213,"Huffy 20"" Sea Star Kids' Bike",60.0,0.0,True,True,True,0.0,False,0.0,0.692
+W214,Kinetic Sand 2lb Pink Shimmer,10.99,0.0,True,True,True,0.0,False,0.0,0.436
+W215,Wooden Alphabet Puzzle,7.88,0.0,True,True,True,0.0,False,0.0,0.4
+W216,Play Food Basket Set 100-pc,9.97,0.0,True,True,True,0.0,False,0.0,0.562
+W217,Hot Wheels 20-Car Pack,23.98,0.0,True,True,True,0.0,False,0.0,0.804
+W218,Bicycle Playing Cards 4-Pack,13.79,0.0,True,True,True,0.0,False,0.0,0.619
+W219,Baby's First Blocks Shape Sorter,9.97,0.0,True,True,True,0.0,False,0.0,0.16
+W220,Razor Dirt Rocket MX125 Electric Dirt Bike,218.0,0.0,True,True,True,0.0,False,0.0,0.294
+W222,Yahtzee Classic Dice Game,8.88,0.0,True,True,True,0.0,False,0.0,0.459
+W223,Kinetic Sand 2lb Blue,9.97,0.0,True,True,True,0.0,False,0.0,0.436
+W224,ABC Wooden Blocks 40-pc,9.97,0.0,True,True,True,0.0,False,0.0,0.4
+W226,Hot Wheels 5-Pack,6.14,0.0,True,True,True,0.0,False,0.0,0.804
+W227,Phase 10 Card Game,6.97,0.0,True,True,True,0.0,False,0.0,0.476
+W228,Minnie Mouse Bowtique Shopping Cart,10.0,0.0,True,True,True,0.0,False,0.0,0.329
+W232,Razor Black Label E90 Electric Scooter,88.0,0.0,True,True,True,0.0,False,0.0,0.767
+W233,Twister Party Game,19.97,0.0,True,True,True,0.0,False,0.0,0.595
+W234,Minnie Mouse Flipping Fun Play Kitchen,55.0,0.0,True,True,True,0.0,False,0.0,0.588
+W235,Lightning McQueen RC Car 1:24,15.99,0.0,True,True,True,0.0,False,0.0,0.673
+W237,Little People See 'n Say,19.55,0.0,True,True,True,0.0,False,0.0,0.237
+W238,VTech Chomp & Count Dino,19.97,0.0,True,True,True,0.0,False,0.0,0.163
+W239,Fidget Box 24 Sensory Toys,24.97,0.0,True,True,True,0.0,False,0.0,0.517
+W241,Mickey Mouse Stow n Go Garage,17.99,0.0,True,True,True,0.0,False,0.0,0.343
+W242,Barbie Convertible Toy Car,15.0,0.0,True,True,True,0.0,False,0.0,0.828
+W243,Step2 Up & Down Roller Coaster,129.0,0.0,True,True,True,0.0,False,0.0,0.173
+W244,VTech Turn & Learn Driver,19.9,0.0,True,True,True,0.0,False,0.0,0.163
+W245,HALO Supreme Big Wheel Scooter,44.93,0.0,True,True,True,0.0,False,0.0,0.289
+W246,LEGO Speed Champions Nissan Skyline GT-R,41.99,0.0,True,True,True,0.0,False,0.0,0.44
+W247,Melissa & Doug Cleaning Set,27.97,0.0,True,True,True,0.0,False,0.0,0.544
+W248,Spider-Man Super Web Slinger,15.99,0.0,True,True,True,0.0,False,0.0,0.37
+W249,Nerf Elite 2.0 Eaglepoint Blaster,19.88,0.0,True,True,True,0.0,False,0.0,0.76
+W250,Sharper Image Kids' Stunt Drone,38.96,0.0,True,True,True,0.0,False,0.0,0.313
+W251,VTech Pop-a-Balls Bulldozer,19.97,0.0,True,True,True,0.0,False,0.0,0.163
+W252,Giant 4ft Teddy Bear,31.99,0.0,True,True,True,0.0,False,0.0,0.219
+W256,Radio Flyer 4-in-1 Stroll 'N Trike,88.0,0.0,True,True,True,0.0,False,0.0,0.406
+W258,VTech KidiBeats Drum Set,19.97,0.0,True,True,True,0.0,False,0.0,0.163
+W259,Joyracer 24V 2-Seat Ride-On Truck,212.99,0.0,True,True,True,0.0,False,0.0,0.304
+W261,Laugh & Learn Learn with Sis Walker,34.99,0.0,True,True,True,0.0,False,0.0,0.16
+W262,Ello Flip & Fill 32oz Water Bottle,19.97,0.0,True,True,True,0.0,False,0.0,0.81
+W263,U.S. Polo Assn. Boys' Slippers,16.98,0.0,True,True,True,0.0,False,0.0,0.432
+W264,BHG Artglass Ultrasonic Diffuser,20.88,0.0,True,True,True,0.0,False,0.0,0.357
+W265,BHG Faux Wool / Faux Fur Throw,19.96,0.0,True,True,True,0.0,False,0.0,0.324
+W266,Free Assembly Beanie & Mittens Set,9.98,0.0,True,True,True,0.0,False,0.0,0.165
+W267,DAISE Tinted Lip Balm Trio,15.0,0.0,True,True,True,0.0,False,0.0,0.764
+W268,Mainstays Single Serve Coffee Maker,24.68,0.3966583734595537,True,True,True,1.0,False,0.0,0.37
+W270,Old Spice Holiday Gift Pack (Swagger),15.0,0.0,True,True,True,0.0,False,0.0,0.171
+W271,BHG Gem Channel Faux Fur Throw,24.96,0.0,True,True,True,0.0,False,0.0,0.324
+W274,Astercook 4-pc Bamboo Cutting Board Set,19.34,0.0,True,True,True,0.0,False,0.0,0.721
+W278,Old Spice Holiday Gift Pack (Fiji),15.0,0.0,True,True,True,0.0,False,0.0,0.171
+W279,CrunchLabs Turbo Trick Planes,14.97,0.0,True,True,True,0.0,False,0.0,0.463
+W280,Coastal Living Reversible Fleece Throw,4.99,0.0,True,True,True,0.0,False,0.0,0.268
+W283,Joyspun Dreamy Soft Pajama Set,16.98,0.0,True,True,True,0.0,False,0.0,0.814
+W284,Beautiful 2.5Qt Dip & Serve Slow Cooker,19.98,0.0,True,True,True,0.0,False,0.0,0.237
+W285,Snoop on the Stoop Plush,24.97,0.0,True,True,True,0.0,False,0.0,0.243
+W286,CrunchLabs Elephant Toothpaste Blast,24.97,0.0,True,True,True,0.0,False,0.0,0.463
+W287,Dolly on the Holly Plush,53.89,0.0,True,True,True,0.0,False,0.0,0.212
+W290,Wonder Nation Kids' Cozy Slippers,7.0,0.0,True,True,True,0.0,False,0.0,0.432
+W291,Ecetana Knit Memory Foam Slippers,9.49,0.0,True,True,True,0.0,False,0.0,0.432
+W292,CrunchLabs Egg Drop Challenge,14.97,0.0,True,True,True,0.0,False,0.0,0.463
+W293,LEGO Pokémon SMART Play Charmander & Geodude,19.99,0.0,True,True,True,0.0,False,0.0,0.518
+W294,Old Spice x NFL Collector's Gift Pack,15.0,0.0,True,True,True,0.0,False,0.0,0.171
+W296,Wilson WNBA DRV Outdoor Basketball,15.94,0.0,True,True,True,0.0,False,0.0,0.344
+W297,Exclusivo Mezcla Plush Fleece Throw,8.99,0.0,True,True,True,0.0,False,0.0,0.268
+W299,Grinch Mug + Hot Cocoa Set,4.96,0.0,True,True,True,0.0,False,0.0,0.175
+W300,Barbie Malibu Travel Doll,9.99,0.0,True,True,True,0.0,False,0.0,0.828
+W301,Slime Mart Mozzarella Sticks Slime Kit,,0.0,True,True,True,0.0,False,0.0,0.487
+W303,Mainstays 3-Wick Candle (Winter Woods),4.97,0.0,True,True,True,0.0,False,0.0,0.338
+W305,Hot Wheels Mystery Models,1.28,0.0,True,True,True,0.0,False,0.0,0.804
+W306,La Squish Kitty Squishy,7.97,0.0,True,True,True,0.0,False,0.0,0.595
+W308,La Roche-Posay Toleriane Foaming Face Wash,19.97,0.0,True,True,True,0.0,False,0.0,0.572
+W311,Mainstays 3-Wick Candle (Apple Pie),4.97,0.0,True,True,True,0.0,False,0.0,0.338
+W312,Hot Wheels 8-Car Pack,9.79,0.0,True,True,True,0.0,False,0.0,0.804
+W313,La Squish Waffle Bun Bun Squishy,7.97,0.0,True,True,True,0.0,False,0.0,0.595
+W314,Sticker Therapy Kawaii Kitties,2.97,0.0,True,True,True,0.0,False,0.0,0.313
+W317,Mainstays 5-Cup Drip Coffee Maker,13.44,0.5311001262870878,True,True,True,1.0,False,0.0,0.425
+W318,Barbie Royal Fashion Doll,5.97,0.0,True,True,True,0.0,False,0.0,0.828
+W319,Carter's Christmas Sleep 'N Play,9.0,0.0,True,True,True,0.0,False,0.0,0.259
+W320,Wonder Nation Girls' Faux Fur Slippers,10.0,0.0,True,True,True,0.0,False,0.0,0.432
+W321,Spidey Team Copter Playset,12.99,0.0,True,True,True,0.0,False,0.0,0.519
+W322,Wonder Nation Girls' Beanie & Gloves,5.98,0.0,True,True,True,0.0,False,0.0,0.301
+W323,YAYA Kids' Travel Tumbler 12oz,11.97,0.0,True,True,True,0.0,False,0.0,0.226
+W324,Joyspun Embellished Slippers,15.98,0.0,True,True,True,0.0,False,0.0,0.432
+W325,Sad Baby Animals Blind Box,9.99,0.0,True,True,True,0.0,False,0.0,0.223
+W326,MUK LUKS Fluffy Crew Socks 6-Pack,11.97,0.0,True,True,True,0.0,False,0.0,0.372
+W327,Cate & Chloe Lauren Hoop Earrings,12.99,0.0,True,True,True,0.0,False,0.0,0.603
+W328,Pets Alive Mommy Capybara & Baby,17.49,0.0,True,True,True,0.0,False,0.0,0.205
+W329,Mainstays Red Bow Glass Candle,12.84,0.0,True,True,True,0.0,False,0.0,0.338
+W330,DAYBETTER Candle Warmer Lamp,20.9,0.0,True,True,True,0.0,False,0.0,0.499
+W331,Amy and Annette Gold Huggie Hoops,10.0,0.0,True,True,True,0.0,False,0.0,0.396
+W332,BHG Luxe Heavyweight Plush Throw,19.97,0.0,True,True,True,0.0,False,0.0,0.253
+W334,Frozen 2 Elsa Styling Head,14.97,0.0,True,True,True,0.0,False,0.0,0.294
+W336,Grinch Ceramic Cocoa Mug Gift Set,4.96,0.0,True,True,True,0.0,False,0.0,0.175
