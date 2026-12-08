@@ -85,9 +85,11 @@ def resize_members():
 def reset_group(demo=False):
     for key in list(S.keys()): del S[key]
     initialize_group(demo)
-def valid_group(): return bool(S.group['recipient'].strip()) and len(S.members)>=2 and total_budget(S.members)>0 and all(m['name'].strip() for m in S.members) and len({m['name'].strip().casefold() for m in S.members})==len(S.members)
+def valid_group(): return bool(S.group['recipient'].strip()) and len(S.members)>=1 and total_budget(S.members)>0 and all(m['name'].strip() for m in S.members) and len({m['name'].strip().casefold() for m in S.members})==len(S.members)
 def generate():
-    if not valid_group(): st.error('Enter a recipient, at least two distinct member names and a positive pooled budget.'); return
+    if not valid_group():
+        st.error('Enter a recipient, at least one gifter, unique gifter names, and a positive budget.')
+        return
     try:
         with st.spinner('Finding one gift within your shared budget…'):
             result=get_recommendations(build_request(S.group,S.members))
@@ -180,7 +182,7 @@ if S.page=='Group':
     with st.container(key='gifters_panel'):
         st.markdown('<div class="section-kicker">02 / THE GIFTERS</div><div class="section-heading">Gifters</div>',unsafe_allow_html=True)
         if 'giver_count' not in S: S.giver_count=len(S.members) or None
-        st.selectbox('How many people are giving this gift?',options=list(range(2,13)),key='giver_count',index=None,placeholder='Choose number of gifters',on_change=resize_members)
+        st.selectbox('How many people are giving this gift?',options=list(range(1,13)),key='giver_count',index=None,placeholder='Choose number of gifters',on_change=resize_members)
         if not S.members:
             st.caption('Select a group size to reveal individual profiles.')
         else:
@@ -213,7 +215,8 @@ if S.page=='Group':
     if S.members:
         with st.container(key='budget_panel',border=True):
             a,b=st.columns([2,1]); a.metric('Combined gift budget',money(total_budget(S.members))); b.metric('Gifters',len(S.members))
-    if not valid_group(): st.info('Add a recipient name, at least two distinct member names, and a positive pooled budget to continue.')
+    if not valid_group():
+        st.info('Add a recipient name, at least one gifter, unique gifter names, and a positive budget to continue.')
     if current():
         st.caption('Your existing recommendations and votes are saved for this brief.')
         if st.button('Continue to existing recommendations →',type='primary',use_container_width=True): go('Discover')
