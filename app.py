@@ -12,11 +12,45 @@ st.set_page_config(page_title='Walmart Together | Group Gifting',page_icon='🎁
 st.markdown('<style>'+Path(__file__).with_name('styles.css').read_text()+'</style>',unsafe_allow_html=True)
 S=st.session_state
 def initialize_group(demo=False):
-    S.group=dict(recipient='Alex' if demo else '',relationship='Friend',occasions=['birthday'] if demo else [],description='A gift for someone who enjoys music and travel.' if demo else '')
-    S.members=[member('Emma',30,['music','tech'],'Portable speaker'),member('James',25,['travel','music'],'Something useful for trips'),member('Sophia',40,['music','tech'],'Good sound quality'),member('Daniel',25,['music'],'Wireless headphones')] if demo else []
-    S.member_drafts=list(S.members)
-    S.page='Group'; S.result=None; S.result_sig=None; S.votes={}; S.revision=0; S.decision_revision=0; S.final=None; S.error=None; S.tie_choice=None
-    S.giver_count=len(S.members) or None
+    S.group = dict(
+        recipient='Emily' if demo else '',
+        relationship='Friend',
+        occasions=['birthday'] if demo else [],
+        description=''
+    )
+
+    S.members = [
+        member(
+            'Andy',
+            40,
+            ['outdoors', 'camping'],
+            'Emily loves spending time outdoors, especially hiking and camping on weekends.'
+        ),
+        member(
+            'Betty',
+            40,
+            ['coffee', 'cooking'],
+            'Emily is always drinking coffee at work and enjoys cooking at home. I would like to get her something useful for her daily routine.'
+        ),
+        member(
+            'Cindy',
+            40,
+            ['travel', 'photography', 'outdoors'],
+            'Emily enjoys traveling and taking photos wherever she goes. She is planning a road trip next month.'
+        )
+    ] if demo else []
+
+    S.member_drafts = list(S.members)
+    S.page = 'Group'
+    S.result = None
+    S.result_sig = None
+    S.votes = {}
+    S.revision = 0
+    S.decision_revision = 0
+    S.final = None
+    S.error = None
+    S.tie_choice = None
+    S.giver_count = len(S.members) or None
 if 'group' not in S: initialize_group()
 
 PAGES=[('Group','01  Plan together'),('Discover','02  Discover & vote'),('Finalize','03  Finalize & split')]
